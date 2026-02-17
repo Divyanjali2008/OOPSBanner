@@ -1,0 +1,8 @@
+class OOPmain
+Public Static main(String args[]){
+
+        System.out.println(oop banner app);
+
+	    System.out.println("UV1 oops banner");
+		}
+	}
